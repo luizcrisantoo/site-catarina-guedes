@@ -1,0 +1,9 @@
+/* Paleta da Catarina: azul-turquesa das artes do Instagram */
+:root {
+  --brand: #16879a; --brand-strong: #11707f; --brand-deep: #0c5360; --gold: #d4f0f3; --accent: #4cc1d1; --wine: #073640; --wine-deep: #05262d;
+  --bg-1: #f9fcfc; --bg-2: #edf6f7; --bg-3: #d9ecef; --bg-4: #11707f; --bg-5: #0a4a55; --bg-6: #0c5360; --bg-7: #063139;
+  --text: #142a2e; --text-muted: #46595d; --text-on-dark: #fbf8f6; --text-on-dark-muted: #d3e8eb; --line: #dcebed;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
